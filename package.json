@@ -1,10 +1,14 @@
+
 {
   "name": "champions-consulting-website",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "scripts": { "build": "vite build" },
+  "scripts": {
+    "build": "vite build"
+  },
   "dependencies": {
+    "clsx": "^2.1.1",
     "lucide-react": "^0.453.0",
     "react": "^19.2.1",
     "react-dom": "^19.2.1"
