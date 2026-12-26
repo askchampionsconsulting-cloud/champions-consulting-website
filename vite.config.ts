@@ -5,8 +5,13 @@ import path from 'node:path';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  root: path.resolve(import.meta.dirname, 'client'),
-  publicDir: path.resolve(import.meta.dirname, 'client', 'public'),
-  resolve: { alias: { '@': path.resolve(import.meta.dirname, 'client', 'src') } },
-  build: { outDir: path.resolve(import.meta.dirname, 'dist'), emptyOutDir: true },
+  resolve: {
+    alias: {
+      '@': path.resolve(import.meta.dirname, 'src'),
+    },
+  },
+  build: {
+    outDir: path.resolve(import.meta.dirname, 'dist'),
+    emptyOutDir: true,
+  },
 });
